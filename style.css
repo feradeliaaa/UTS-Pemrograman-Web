@@ -1,0 +1,211 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY PASTEL */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+
+  /* background pastel */
+  background: linear-gradient(
+    135deg,
+    #fff1eb,  /* peach lembut */
+    #ace0f9,  /* biru langit */
+    #fbc2eb,  /* pink soft */
+    #fdfbfb   /* putih bersih */
+  );
+
+  background-size: 400% 400%;
+  animation: softMove 12s ease infinite;
+
+  padding: 20px;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+/* ANIMASI */
+@keyframes softMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+/* ANIMASI */
+@keyframes pastelMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ========================= */
+/* BOX STYLE  */
+/* ========================= */
+header,
+nav,
+main,
+section,
+article,
+form,
+footer {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+
+  padding: 30px;
+  margin: 15px auto;
+
+  max-width: 1000px;
+
+  border-radius: 15px;
+  box-shadow: 0 7px 20px rgba(0,0,0,0.1);
+}
+
+/* ================= */
+/* NAVBAR */
+/* ================= */
+.navbar {
+  background: #ffffffcc;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* MENU */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #0056b3;
+  font-weight: bold;
+}
+
+/* ================= */
+/* HEADER BOX  */
+/* ================= */
+h1, h2, h3 {
+  display: block;
+  width: fit-content;
+  margin: 10px auto;
+
+  padding: 10px 16px;
+
+  border: 2px solid #ff7aa2;  
+  border-radius: 12px;
+
+  color: #6a1b4d;
+
+  /* background pastel */
+  background: linear-gradient(
+    135deg,
+    rgba(255, 122, 162, 0.15),
+    rgba(167, 139, 250, 0.15)
+  );
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+  text-align: center;
+  transition: 0.5s ease;
+}
+
+/* hover */
+h1:hover, h2:hover, h3:hover {
+  transform: scale(1.05);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 122, 162, 0.3),
+    rgba(167, 139, 250, 0.3)
+  );
+}
+/* ================= */
+/* HERO */
+/* ================= */
+.hero {
+  text-align: center;
+}
+
+/* ================= */
+/* GRID */
+/* ================= */
+.skill-container,
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* CARD ITEM */
+article {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+select,
+textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */
+button {
+  background: #ff7aa2;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff7aa2;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  color: #ff7aa2;
+  font-weight: bold;
+}
+
+/* ================= */
+/* RESPONSIVE */
+/* ================= */
+@media (max-width: 768px) {
+  .skill-container,
+  .project-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .skill-container,
+  .project-container {
+    grid-template-columns: 1fr;
+  }
+}

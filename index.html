@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form </title>
+    <link rel="stylesheet" href="style.css">
+<head>
+<body>
+
+<header>
+      <div class="container">
+        <h1>Tech Conference 2026</h1>
+        <nav>
+             <a href="#tentang">Tentang</a>
+             <a href="#registrasi">Registrasi</a>
+             <a href="#informasi">Informasi</a>
+             </nav>
+      </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+      <h2>Future of Technology Starts Here</h2>
+      <p>Eksplorasi Teknologi Masa Depan dalam Satu Konferensi Global 2026.</p>
+      <a href="#registrasi" class="btn">Daftar Sekarang</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+  <h2>Tentang Acara</h2>
+  <p>Tech Conference 2026 adalah ajang pertemuan teknologi terbesar yang menghadirkan inovasi terbaru dari seluruh dunia.
+      Acara ini mempertemukan para ahli developer, pelaku industri untuk berbagi wawasan tentang Artificial Intelligence,
+      Web Development, Cyber Security, dan Cloud Computing.</p>
+</section>
+
+<section class="section light">
+  <h2>Topik Utama</h2>
+  <ul>
+    <li>Web Development</li>
+    <li>Artificial Intelligence</li>
+    <li>Data Science</li>
+    <li>Cloud Computing</li>
+    <li>Internet of Things (IoT)</li>
+    <li>Cyber Security</li>
+  </ul>
+</section>
+
+<section id="registrasi">
+  <h2>Form Pendaftaran Peserta</h2>
+  <form>
+<input type="text" id="nama" placeholder="Nama Lengkap" required>
+<input type="text" placeholder="Asal Kampus" required>
+<input type="email" id="email" placeholder="Email" required>
+<input type="tel" id="telp" placeholder="Masukkan Nomor HP" required>
+     <label>Kategori:</label>
+        <select id="kategori" required>
+            <option value="">-- Pilih --</option>
+            <option value="Mahasiswa">Mahasiswa</option>
+            <option value="Dosen">Dosen</option>
+        </select>
+    <button type="submit">Daftar</button>
+  </form>
+</section>
+<div id="hasil"></div>
+
+
+<script src="script.js"></script>
+
+
+<footer id="contact">
+
+  <p>© 2026 Tech Conference. All Rights Reserved.</p>
+  
+</footer>
+
+</body>
+</head>
